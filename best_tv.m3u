@@ -6,21 +6,29 @@ https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01
 #EXTINF:-1 group-title="港台精选",NHK G
 https://nl.utako.moe/NHK_G/index.m3u8
 #EXTINF:-1 group-title="港台精选",NHK E
+http://58.82.168.138:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
+#EXTINF:-1 group-title="港台精选",NHK E
 http://203.156.125.135:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK E
 https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd02
 #EXTINF:-1 group-title="港台精选",NHK E
 https://nl.utako.moe/NHK_E/index.m3u8
 #EXTINF:-1 group-title="港台精选",NHK G Osaka
+http://58.82.168.138:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
+#EXTINF:-1 group-title="港台精选",NHK G Osaka
 http://203.156.125.135:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK G Osaka
 https://naori-test.netgenx.site/pxx.php?shk_cid=gx06
+#EXTINF:-1 group-title="港台精选",NHK BS
+http://58.82.168.138:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK BS
 http://203.156.125.135:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK BS
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs11
 #EXTINF:-1 group-title="港台精选",NHK BS
 https://nl.utako.moe/NHK_BS/index.m3u8
+#EXTINF:-1 group-title="港台精选",NHK BS4K
+http://58.82.168.138:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK BS4K
 http://203.156.125.135:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK BS4K
@@ -30,11 +38,15 @@ https://nl.utako.moe/bsp4k/index.m3u8
 #EXTINF:-1 group-title="港台精选",NHK World-Japan
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 group-title="港台精选",Golf Network
+http://58.82.168.138:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
+#EXTINF:-1 group-title="港台精选",Golf Network
 http://203.156.125.135:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Golf Network
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs03
 #EXTINF:-1 group-title="港台精选",Golf Network
 https://nl.utako.moe/golf_network/index.m3u8
+#EXTINF:-1 group-title="港台精选",Cartoon Network
+http://58.82.168.138:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Cartoon Network
 http://203.156.125.135:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Cartoon Network
@@ -44,9 +56,37 @@ https://naori-test.netgenx.site/pxx.php?shk_cid=cs25
 #EXTINF:-1 group-title="港台精选",Cartoon Network
 https://nl.utako.moe/cartoon_network/index.m3u8
 #EXTINF:-1 group-title="港台精选",Discovery Channel
+http://58.82.168.138:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
+#EXTINF:-1 group-title="港台精选",Discovery Channel
 http://203.156.125.135:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Discovery Channel
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs08
+#EXTINF:-1 group-title="港台精选",HBO HD
+http://125.227.210.55:1003/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",Discovery Asia
+http://125.227.210.55:1004/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",TVBS新聞台
+http://125.227.210.55:1036/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",TVBS
+http://125.227.210.55:1038/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",TVBS
+http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
+#EXTINF:-1 group-title="港台精选",TVBS娛樂台
+http://125.227.210.55:3047/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",三立台灣台
+http://125.227.210.55:3020/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",三立新聞
+http://125.227.210.55:3022/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",中天綜合
+http://125.227.210.55:4048/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",中天娛樂
+http://125.227.210.55:3044/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",非凡新聞
+http://125.227.210.55:1086/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",GTV八大第一台
+http://125.227.210.55:1085/VideoInput/play.ts
+#EXTINF:-1 group-title="港台精选",NHK World Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 group-title="港台精选",翡翠台4K(字幕)
 http://cdn6.123.rr.kg/163189/fct4k
 #EXTINF:-1 group-title="港台精选",翡翠台(字幕)
@@ -119,8 +159,6 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 group-title="港台精选",中天新聞台
 http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837
-#EXTINF:-1 group-title="港台精选",TVBS
-http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="港台精选",TVBS台劇台
 http://4gtv.cnlive.club/channel/49342c47/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="港台精选",TVBS新聞
