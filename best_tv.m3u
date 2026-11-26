@@ -1,10 +1,28 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
+#EXTINF:-1 group-title="港台精选",香港动作大片
+http://cfss.cc/api/yy/1382736816.m3u8
+#EXTINF:-1 group-title="港台精选",易中天品三国
+http://cfss.cc/api/yy/1354931498.m3u8
+#EXTINF:-1 group-title="港台精选",NHK World
+https://nhk.lls.pbs.org/index.m3u8
+#EXTINF:-1 group-title="港台精选",NHK World
+http://124.222.153.240/kakaotv/get_channel.php?channel=nhk_world#.m3u8
+#EXTINF:-1 group-title="港台精选",NHKG
+https://nhk4.mov3.co/hls/nhk.m3u8
+#EXTINF:-1 group-title="港台精选",NHK G HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd01
+#EXTINF:-1 group-title="港台精选",NHK E HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd02
+#EXTINF:-1 group-title="港台精选",NHK G
+https://ri.shinori.my.id/pxx.php?shk_cid=gd01
 #EXTINF:-1 group-title="港台精选",NHK G
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 #EXTINF:-1 group-title="港台精选",NHK G
 https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01
 #EXTINF:-1 group-title="港台精选",NHK G
 https://nl.utako.moe/NHK_G/index.m3u8
+#EXTINF:-1 group-title="港台精选",NHK E
+https://ri.shinori.my.id/pxx.php?shk_cid=gd02
 #EXTINF:-1 group-title="港台精选",NHK E
 http://58.82.168.138:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK E
@@ -14,11 +32,15 @@ https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd02
 #EXTINF:-1 group-title="港台精选",NHK E
 https://nl.utako.moe/NHK_E/index.m3u8
 #EXTINF:-1 group-title="港台精选",NHK G Osaka
+https://ri.shinori.my.id/pxx.php?shk_cid=gx06
+#EXTINF:-1 group-title="港台精选",NHK G Osaka
 http://58.82.168.138:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK G Osaka
 http://203.156.125.135:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK G Osaka
 https://naori-test.netgenx.site/pxx.php?shk_cid=gx06
+#EXTINF:-1 group-title="港台精选",NHK BS
+https://ri.shinori.my.id/pxx.php?shk_cid=bs11
 #EXTINF:-1 group-title="港台精选",NHK BS
 http://58.82.168.138:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK BS
@@ -28,6 +50,8 @@ https://naori-test.netgenx.site/pxx.php?shk_cid=bs11
 #EXTINF:-1 group-title="港台精选",NHK BS
 https://nl.utako.moe/NHK_BS/index.m3u8
 #EXTINF:-1 group-title="港台精选",NHK BS4K
+https://ri.shinori.my.id/pxx.php?shk_cid=bs01
+#EXTINF:-1 group-title="港台精选",NHK BS4K
 http://58.82.168.138:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
 #EXTINF:-1 group-title="港台精选",NHK BS4K
 http://203.156.125.135:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
@@ -35,8 +59,8 @@ http://203.156.125.135:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs01
 #EXTINF:-1 group-title="港台精选",NHK BS4K
 https://nl.utako.moe/bsp4k/index.m3u8
-#EXTINF:-1 group-title="港台精选",NHK World-Japan
-https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 group-title="港台精选",Golf Network
+https://ri.shinori.my.id/pxx.php?shk_cid=cs03
 #EXTINF:-1 group-title="港台精选",Golf Network
 http://58.82.168.138:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Golf Network
@@ -45,6 +69,8 @@ http://203.156.125.135:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs03
 #EXTINF:-1 group-title="港台精选",Golf Network
 https://nl.utako.moe/golf_network/index.m3u8
+#EXTINF:-1 group-title="港台精选",Cartoon Network
+https://ri.shinori.my.id/pxx.php?shk_cid=cs25
 #EXTINF:-1 group-title="港台精选",Cartoon Network
 http://58.82.168.138:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Cartoon Network
@@ -56,11 +82,63 @@ https://naori-test.netgenx.site/pxx.php?shk_cid=cs25
 #EXTINF:-1 group-title="港台精选",Cartoon Network
 https://nl.utako.moe/cartoon_network/index.m3u8
 #EXTINF:-1 group-title="港台精选",Discovery Channel
+https://ri.shinori.my.id/pxx.php?shk_cid=cs08
+#EXTINF:-1 group-title="港台精选",Discovery Channel
 http://58.82.168.138:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Discovery Channel
 http://203.156.125.135:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
 #EXTINF:-1 group-title="港台精选",Discovery Channel
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs08
+#EXTINF:-1 group-title="港台精选",香港奇案 1
+https://dubo.oulehdtv.tv/ts5/20260715/7py57gk0/mp4/7py57gk0.mp4/master.m3u8
+#EXTINF:-1 group-title="港台精选",香港奇案 2
+https://dubo.oulehdtv.tv/ts5/20260715/l65dw3q6/mp4/l65dw3q6.mp4/master.m3u8
+#EXTINF:-1 group-title="港台精选",吞噬星空剧场版 决战原始星
+https://v.gsuus.com/play/hls/dG6v7qJb/index.m3u8
+#EXTINF:-1 group-title="港台精选",非凡劫案
+https://play.xluuss.com/play/hls/e9r1Xl3a/index.m3u8
+#EXTINF:-1 group-title="港台精选",虹猫蓝兔火凤凰
+https://play.ly166.com:65/videos/20250119/678c67bb1672d95e8355d7fb/2dbc94/index.m3u8
+#EXTINF:-1 group-title="港台精选",Fox News
+https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+#EXTINF:-1 group-title="港台精选",八大戏剧
+http://61.221.215.25:8800/hls/39/index.m3u8
+#EXTINF:-1 group-title="港台精选",三立戏剧
+http://61.221.215.25:8800/hls/41/index.m3u8
+#EXTINF:-1 group-title="港台精选",纬来精彩
+http://61.221.215.25:8800/hls/48/index.m3u8
+#EXTINF:-1 group-title="港台精选",NHK WORLD
+http://61.221.215.25:8800/hls/51/index.m3u8
+#EXTINF:-1 group-title="港台精选",八大第一
+http://61.221.215.25:8800/hls/55/index.m3u8
+#EXTINF:-1 group-title="港台精选",八大综合
+http://61.221.215.25:8800/hls/56/index.m3u8
+#EXTINF:-1 group-title="港台精选",八大戏剧台HD
+http://61.221.215.25:8800/hls/39/index.m3u8
+#EXTINF:-1 group-title="港台精选",八大综合台HD
+http://61.221.215.25:8800/hls/56/index.m3u8
+#EXTINF:-1 group-title="港台精选",八大第1台HD
+http://61.221.215.25:8800/hls/55/index.m3u8
+#EXTINF:-1 group-title="港台精选",三立戏剧台
+http://61.221.215.25:8800/hls/41/index.m3u8
+#EXTINF:-1 group-title="港台精选",凤凰资讯
+http://61.221.215.25:8800/hls/47/index.m3u8
+#EXTINF:-1 group-title="港台精选",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 group-title="港台精选",东森美洲
+http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
+#EXTINF:-1 group-title="港台精选",台视新闻
+http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 group-title="港台精选",民视新闻
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 group-title="港台精选",东森美洲2
+http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8
+#EXTINF:-1 group-title="港台精选",东森新闻
+http://211.23.114.106:8510/http/61.221.81.94:8088/hls/71/813/ch44.m3u8
+#EXTINF:-1 group-title="港台精选",年代新闻
+http://211.23.114.106:8517/http/60.251.39.91:8081/hls/67/809/ch27.m3u8
+#EXTINF:-1 group-title="港台精选",NHK World-Japan
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 group-title="港台精选",HBO HD
 http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 group-title="港台精选",Discovery Asia
@@ -205,8 +283,6 @@ http://cristalfumacento.xyz:80/movie/43416216/78523449/2324246.mp4
 http://cristalfumacento.xyz:80/movie/43416216/78523449/2324139.mp4
 #EXTINF:-1 group-title="港台精选",Yngr Kira Fox Scene
 http://cristalfumacento.xyz:80/movie/43416216/78523449/2324042.mp4
-#EXTINF:-1 group-title="港台精选",NHK World
-http://124.222.153.240/kakaotv/get_channel.php?channel=nhk_world#.m3u8
 #EXTINF:-1 group-title="港台精选",NHK G (Server 2)
 https://uk.utako.moe/NHK_G/index.m3u8
 #EXTINF:-1 group-title="港台精选",NHK E (Server 2)
