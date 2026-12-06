@@ -1,4 +1,38 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
+#EXTINF:-1 group-title="港台精选",经典香港电影
+http://8.134.101.151/jdxgdy
+#EXTINF:-1 group-title="港台精选",中天新闻
+http://8.134.101.151/ztxw
+#EXTINF:-1 group-title="港台精选",中天新闻
+http://8.134.101.151/ztxw-1
+#EXTINF:-1 group-title="港台精选",中天新闻
+http://8.134.101.151/ztxw-2
+#EXTINF:-1 group-title="港台精选",中天新闻
+http://8.134.101.151/ztxw-3
+#EXTINF:-1 group-title="港台精选",三立新闻
+http://8.134.101.151/inews
+#EXTINF:-1 group-title="港台精选",东森新闻
+http://8.134.101.151/ebcnews
+#EXTINF:-1 group-title="港台精选",东森新闻
+http://211.23.114.106:8510/http/61.221.81.94:8088/hls/71/813/ch44.m3u8
+#EXTINF:-1 group-title="港台精选",中视新闻
+http://8.134.101.151/ctvnews
+#EXTINF:-1 group-title="港台精选",华视新闻
+http://8.134.101.151/ctsnews
+#EXTINF:-1 group-title="港台精选",民视新闻
+http://8.134.101.151/ftvnews
+#EXTINF:-1 group-title="港台精选",民视新闻
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 group-title="港台精选",TVBS新闻
+http://8.134.101.151/tvbsnews
+#EXTINF:-1 group-title="港台精选",LIVE三立
+http://8.134.101.151/setnews
+#EXTINF:-1 group-title="港台精选",台视新闻
+http://8.134.101.151/ttvnews
+#EXTINF:-1 group-title="港台精选",台视新闻
+http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 group-title="港台精选",BTWS1
+http://8.134.101.151/btws-1
 #EXTINF:-1 group-title="港台精选",香港动作大片
 http://cfss.cc/api/yy/1382736816.m3u8
 #EXTINF:-1 group-title="港台精选",易中天品三国
@@ -127,14 +161,8 @@ http://61.221.215.25:8800/hls/47/index.m3u8
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 group-title="港台精选",东森美洲
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
-#EXTINF:-1 group-title="港台精选",台视新闻
-http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1 group-title="港台精选",民视新闻
-http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 group-title="港台精选",东森美洲2
 http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8
-#EXTINF:-1 group-title="港台精选",东森新闻
-http://211.23.114.106:8510/http/61.221.81.94:8088/hls/71/813/ch44.m3u8
 #EXTINF:-1 group-title="港台精选",年代新闻
 http://211.23.114.106:8517/http/60.251.39.91:8081/hls/67/809/ch27.m3u8
 #EXTINF:-1 group-title="港台精选",NHK World-Japan
