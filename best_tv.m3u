@@ -1,4 +1,12 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
+#EXTINF:-1 group-title="港台精选",凤凰香港
+http://27.148.240.185/PLTV/88888888/224/3221226929/1.m3u8
+#EXTINF:-1 group-title="港台精选",凤凰香港
+http://39.135.33.209:80/cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226321/index.m3u8?servicetype=1
+#EXTINF:-1 group-title="港台精选",凤凰香港
+http://223.110.236.54/ott.mobaibox.com/PLTV/4/224/3221228530/index.m3u8
+#EXTINF:-1 group-title="港台精选",凤凰香港
+http://194.147.100.152/jsy/p3.php/?id=Oa2v4v96NvWFuGIY7B_hQg&uid=l1.Ypqk36WgIyVCHTGfXuw1pYBFFdNmwebzPnYWnjeadJ2V5LyjUv8
 #EXTINF:-1 group-title="港台精选",经典香港电影
 http://8.134.101.151/jdxgdy
 #EXTINF:-1 group-title="港台精选",中天新闻
